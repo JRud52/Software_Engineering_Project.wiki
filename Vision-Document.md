@@ -1,4 +1,3 @@
-# Vision Document
 Group Members Guy Coccimiglio Justin Rhude Michael Thomas
 
 ## Revision History
@@ -55,9 +54,10 @@ All users will interact with the system via a web client. Each privilege level w
 ## Product Overview
 
 ### Product Perspective
-For our purposes the system will reside entirely online. The system could be integrated to work on any device with internet access. The end goal is to have the system available from user facing terminals located at the entrance of each room. 
-Figure vision- 1. Room Booking System context diagram
-<<<INSERT PICTURE HERE>>>
+For our purposes the system will reside entirely online. The system could be integrated to work on any device with internet access. The end goal is to have the system available from user facing terminals located at the entrance of each room.  
+
+![Room Booking System context diagram](http://placehold.it/1280x720 "Room Booking System context diagram")
+###### Figure vision - 1. Room Booking System context diagram
 
 ### Summary of Benefits
 Supporting Feature | Stakeholder Benefit
