@@ -1,3 +1,3 @@
 # Welcome to the Software_Engineering_Project wiki!
 
-## Keep this updated with documentation for the project
+## Use the sidebar to the right to view the various software development documents.
