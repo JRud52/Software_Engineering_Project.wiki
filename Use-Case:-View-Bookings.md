@@ -20,6 +20,7 @@
 1. User enters the view bookings section of the site
 2. User provides specific room number of query information to identify one or more rooms
 3. User provides the date(s) which they are interested in viewing
-4. System retrieves the current bookings for the given room(s), and displays the information to the student.
+4. System retrieves the current bookings for the given room(s), and displays the information to the user.
+5. User can alter the query data to filter the results.
 
 ## Extensions (or Alternative Flows): 
