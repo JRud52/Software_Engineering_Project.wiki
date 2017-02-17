@@ -1,0 +1,25 @@
+### Scope: Room Booking application
+
+### Level: User Goal
+
+### Primary Actor: General User (Student/Faculty/Administrator)
+
+### Stakeholders and Interests:
+
+- Students: Wants to quickly determine if a room is booked
+- Faculty: Wants to quickly find a suitable empty room
+- Admin: Wants to see the status of all rooms at any given time
+- School Registrar: Wants to be able to keep track of what rooms are being used, and what rooms are free.
+
+### Preconditions: The user has navigated to the booking application website 
+
+### Success Guarentee(or Postconditions): The user has left the view bookings section of the website after finding the status of the room they are interested in.
+
+## Main Success Scenario (or Basic Flow):
+
+1. User enters the view bookings section of the site
+2. User provides specific room number of query information to identify one or more rooms
+3. User provides the date(s) which they are interested in viewing
+4. System retrieves the current bookings for the given room(s), and displays the information to the student.
+
+## Extensions (or Alternative Flows): 
