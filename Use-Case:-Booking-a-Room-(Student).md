@@ -1,8 +1,11 @@
-### Scope: Room Booking application
+### Scope: 
+Room Booking application
 
-### Level: User Goal
+### Level: 
+User Goal
 
-### Primary Actor: Student
+### Primary Actor: 
+Student
 
 ### Stakeholders and Interests:
 
@@ -11,9 +14,11 @@
 - Admin: Wants an easy to use interface to manage users and room bookings, wants to be able to add new rooms easily.
 - School Registrar: Wants to be able to keep track of what rooms are being used, and what rooms are free.
 
-### Preconditions: Student has identified with a login or student card.
+### Preconditions: 
+Student has identified with a login or student card.
 
-### Success Guarentee(or Postconditions): Student logs out after completing the booking, conflicts are resolved successfully, confirmation showing successful room booking is displayed.
+### Success Guarentee(or Postconditions): 
+Student logs out after completing the booking, conflicts are resolved successfully, confirmation showing successful room booking is displayed.
 
 ## Main Success Scenario (or Basic Flow):
 
