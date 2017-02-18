@@ -22,10 +22,11 @@ Student logs out after completing the booking, conflicts are resolved successful
 
 ## Main Success Scenario (or Basic Flow):
 
-1. Student starts new room booking session.
-2. Student selects the room and the date they wish to reserve it.
+1. User enters the view bookings section of the site.
+2. Student selects the current room they have booked.
 3. System retrieves the current bookings for the given room and date, and displays the information to the student.
-6. System displays a confirmation of the room being released
-7. Student logs out.
+4. Student selects to release the room from booking.
+5. System displays a confirmation of the room being released.
+6. Student logs out.
 
 ## Extensions (or Alternative Flows): 
