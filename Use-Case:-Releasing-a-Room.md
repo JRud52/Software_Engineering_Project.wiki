@@ -9,16 +9,16 @@ Student
 
 ### Stakeholders and Interests:
 
-- Students: 
-- Faculty: 
-- Admin: 
-- School Registrar: 
+- Students: Wants to be able to release a room when they are finished, and to be able to get a room if it is empty.
+- Faculty: Wants room booking to be as efficient as possible; rooms that are not being used should be released to other users.
+- Admin: Wants releasing a room to be as user friendly as possible. 
+- School Registrar: Wants users to know that releasing a room should be done when finished early.
 
 ### Preconditions: 
 Student has identified with a login or student card. Student has finished using the room early.
 
-### Success Guarentee(or Postconditions): 
-Student logs out after completing the booking, conflicts are resolved successfully, confirmation showing successful room booking is displayed.
+### Success Guarantee(or Post-conditions): 
+The user has left the view bookings section of the website after releasing the room they have booked. The student logs out successfully
 
 ## Main Success Scenario (or Basic Flow):
 
