@@ -1,8 +1,11 @@
-### Scope: Room Booking application
+### Scope: 
+Room Booking application
 
-### Level: User Goal
+### Level: 
+User Goal
 
-### Primary Actor: General User (Student/Faculty/Administrator)
+### Primary Actor: 
+General User (Student/Faculty/Administrator)
 
 ### Stakeholders and Interests:
 
@@ -11,9 +14,11 @@
 - Admin: Wants to see the status of all rooms at any given time
 - School Registrar: Wants to be able to keep track of what rooms are being used, and what rooms are free.
 
-### Preconditions: The user has navigated to the booking application website 
+### Preconditions: 
+The user has navigated to the booking application website 
 
-### Success Guarentee(or Postconditions): The user has left the view bookings section of the website after finding the status of the room they are interested in.
+### Success Guarentee(or Postconditions): 
+The user has left the view bookings section of the website after finding the status of the room they are interested in.
 
 ## Main Success Scenario (or Basic Flow):
 
