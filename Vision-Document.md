@@ -4,7 +4,7 @@ Group Members Guy Coccimiglio Justin Rhude Michael Thomas
 
 |     Version     |    Date     | Description  |            Author             |
 | --------------- | ----------- | ------------ | ----------------------------- |
-| Inception draft | Feb 3, 2017 | First draft. | Guy Coccimiglio, Justin Rhude |
+| Inception draft | Feb 3, 2017 | First draft. | Guy Coccimiglio               |
 
 ## Introduction
 We envision a user friendly room booking application where the user interacts with a calendar GUI to easy view bookings and reserve rooms. This application will be usable on all modern web browsers and focuses on efficient and effective live updating of room booking information.
