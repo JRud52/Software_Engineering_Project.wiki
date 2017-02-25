@@ -28,5 +28,3 @@ The user has left the view bookings section of the website after releasing the r
 4. Student selects to release the room from booking.
 5. System displays a confirmation of the room being released.
 6. Student logs out.
-
-## Extensions (or Alternative Flows): 
