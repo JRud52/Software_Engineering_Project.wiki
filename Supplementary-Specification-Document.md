@@ -34,3 +34,13 @@ The customer will want to be able to book a room, release a room, or view inform
 ## Supportability 
 The system uses a web based interface, allowing it to be 100% cross platform.
 
+## Interfaces
+
+### Noteworthy Hardware and Interfaces
+- Any modern device with internet access (computers, cellphones, etc.)
+- Terminals outside of rooms.
+
+## Software Interfaces
+- Will use a calendar GUI, web based interface that will allow for many devices to use it. This includes touch-based as well as mouse and keyboard interactivity. 
+
+
