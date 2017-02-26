@@ -1,3 +1,11 @@
+Group Members - Guy Coccimiglio Justin Rhude Michael Thomas
+
+## Revision History
+
+|     Version     |    Date      | Description  |            Author             |
+| --------------- | ------------ | ------------ | ----------------------------- |
+| Inception draft | Feb 10, 2017 | First draft. | Guy Coccimiglio               |
+
 ### Scope: 
 Room Booking application
 
