@@ -33,7 +33,7 @@ Our primary example for comparison is the lab booking system that currently exis
 
  
 ## Key High-Level Goals and Problems of the Stakeholders
-High-Level Goal | Priority | Problems and Concerns | Current Solutions
+High-Level Goal | Priority | Problems and Concerns |
 --- | --- | --- | ---
 Live Updating of room booking information | High | Conflicts will occur if updates are not sent to all users. Live updates need to be fast and efficient to ensure low quality devices do not lag behind. | 
 User friendly web based GUI | High | We must support all major web browsers. Mobile accessibility will be a challenge. | 
