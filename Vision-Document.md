@@ -23,14 +23,6 @@ Our room booking system is targeted for use by faculty and students of universit
 ### Alternatives and Competition
 Our primary example for comparison is the lab booking system that currently exists at Algoma University. This system offers almost none of the features that we plan to include. It is primarily text based and requires a large amount of human interaction in order to function.
 
-## Stakeholder Descriptions
-
-### Market Demographics...
-
-### Stakeholder (Non-User) Summary...
-
-### User Summary...
-
  
 ## Key High-Level Goals and Problems of the Stakeholders
 High-Level Goal | Priority | Problems and Concerns |
@@ -76,6 +68,12 @@ Free and open source
 GPL 
 
 ## Summary of System Features
+* Book rooms via web GUI
+* Manage user privilege levels
+* Live updating of booking information
+* Booking conflict resolution
+* Manage room - add new rooms, remove rooms that are no longer available for booking, update room information
+* Take rooms out of bookings for maintenance
 
 ## Other Requirements and Constraints
-
+Ideally the web GUI will look and function like a calendar where users can see dates and times where they want to book rooms. This system will need 24/7 uptime and cannot be destroyed by outages at the deployment site. Outages may cause unaccounted for conflicts so a check sweep may be necessary on restarts of the system. 
