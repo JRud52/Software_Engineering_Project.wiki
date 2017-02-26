@@ -48,7 +48,7 @@ All users will interact with the system via a web client. Each privilege level w
 ### Product Perspective
 For our purposes the system will reside entirely online. The system could be integrated to work on any device with internet access. The end goal is to have the system available from user facing terminals located at the entrance of each room.  
 
-![Room Booking System context diagram](http://placehold.it/1280x720 "Room Booking System context diagram")
+![Room Booking System context diagram](Software_Engineering_Project/Documents/imgs/ContextDiagram.png "Room Booking System context diagram")
 ###### Figure vision - 1. Room Booking System context diagram
 
 ### Summary of Benefits
