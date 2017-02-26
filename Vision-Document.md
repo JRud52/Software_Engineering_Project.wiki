@@ -65,7 +65,7 @@ Web based interface | Nearly 100% uptime, fully cross platform
 Free and open source
 
 ### Licensing and Installation
-GPL 
+GPL - GNU General Public License
 
 ## Summary of System Features
 * Book rooms via web GUI
