@@ -37,3 +37,12 @@ The user has left the view bookings section of the website after finding the sta
 5. User can alter the query data to filter the results.
 
 ## Extensions (or Alternative Flows): 
+Spontaneous live updates of booking information may be required in the event that a different user booked one or more of the rooms that are currently being viewed by a different user.
+
+1. User enters the view bookings section of the site
+2. User provides specific room number of query information to identify one or more rooms
+3. User provides the date(s) which they are interested in viewing
+4. System retrieves the current bookings for the given room(s), and displays the information to the user.
+5. System receives update notice
+6. System updates bookings to reflect the changes
+7. System informs the user that a change has occurred
