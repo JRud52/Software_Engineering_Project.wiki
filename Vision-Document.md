@@ -35,12 +35,12 @@ Our primary example for comparison is the lab booking system that currently exis
 ## Key High-Level Goals and Problems of the Stakeholders
 High-Level Goal | Priority | Problems and Concerns | Current Solutions
 --- | --- | --- | ---
-Live Updating of room booking information | High |  | 
-User friendly web based GUI | High |  | 
-User privilege hierarchy | High |  | 	
-Efficient use of rooms | Medium |  | 
-Booking conflict resolution | Medium |  | 		
-Room criteria search filtering | Low |  | 
+Live Updating of room booking information | High | Conflicts will occur if updates are not sent to all users. Live updates need to be fast and efficient to ensure low quality devices do not lag behind. | 
+User friendly web based GUI | High | We must support all major web browsers. Mobile accessibility will be a challenge. | 
+User privilege hierarchy | High | If privilege level system fails malicious users can harm the system. Bookings can be disrupted. | 	
+Efficient use of rooms | Medium | Efficient use of rooms will lead to less conflicts. Automating this system will be difficult if users have restrictive preferences. | 
+Booking conflict resolution | Medium | Conflicts are possible but unlikely. We must offer a fast resolution system to deal with conflicts as soon as possible. The time constraint on this process will be a problem. | 		
+Room criteria search filtering | Low | We will need a structured description of rooms to allow for standard search criteria. Searching for nonexistent rooms will be an issue. | 
 
 ### User-Level Goals
 - Students – view booked rooms, book available rooms with low priority
