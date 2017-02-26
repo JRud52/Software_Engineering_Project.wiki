@@ -7,3 +7,5 @@ Group Members - Guy Coccimiglio Justin Rhude Michael Thomas
 | Inception draft | Feb 17, 2017 | First draft. | Justin Rhude                  |
 
 ## The Model
+
+![Domain Model](https://github.com/JRud52/Software_Engineering_Project/wiki/Images/Domain-Model.png)
