@@ -32,10 +32,10 @@ Student logs out after completing the booking, conflicts are resolved successful
 
 1. Student starts new room booking session.
 2. Student selects the room and the date they wish to reserve it.
-3. System retrieves the current bookings for the given room and date, and displays the information to the student.
-4. Student selects an open slot to reserve and the amount of time they need it for.
-5. System confirms that there are no conflicts and books the room for the given times.
-6. System displays a confirmation of the room being successfully booked.
-7. Student logs out.
+3. System locks the time slot in order to prevent conflicts.
+4. System retrieves the current bookings for the given room and date, and displays the information to the student.
+5. Student selects an open slot to reserve and the amount of time they need it for.
+6. System confirms that there are no conflicts and books the room for the given times.
+7. System displays a confirmation of the room being successfully booked.
+8. Student logs out.
 
-## Extensions (or Alternative Flows): 
