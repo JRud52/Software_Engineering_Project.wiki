@@ -35,4 +35,5 @@ The user has left the view bookings section of the website after releasing the r
 3. System retrieves the current bookings for the given room and date, and displays the information to the student.
 4. Student selects to release the room from booking.
 5. System displays a confirmation of the room being released.
-6. Student logs out.
+6. System broadcasts that the room is free to all other sessions.
+7. Student logs out.
