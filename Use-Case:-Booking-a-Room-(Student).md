@@ -37,5 +37,6 @@ Student logs out after completing the booking, conflicts are resolved successful
 5. Student selects an open slot to reserve and the amount of time they need it for.
 6. System confirms that there are no conflicts and books the room for the given times.
 7. System displays a confirmation of the room being successfully booked.
-8. Student logs out.
+8. Student can choose to book other rooms or times using this session.
+9. Student logs out.
 
