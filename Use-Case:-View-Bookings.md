@@ -35,7 +35,7 @@ The user has left the view bookings section of the website after finding the sta
 3. User provides the date(s) which they are interested in viewing
 4. System retrieves the current bookings for the given room(s), and displays the information to the user.
 5. User can alter the query data to filter the results.
-6. User exits the site when finished.
+6. System terminates the session when the user exits the site.
 
 ## Extensions (or Alternative Flows): 
 A. Spontaneous live updates of booking information may be required in the event that a different user booked one or more of the rooms that are currently being viewed by a different user.
