@@ -47,6 +47,7 @@ A. Spontaneous live updates of booking information may be required in the event 
 5. System receives update notice
 6. System updates bookings to reflect the changes
 7. System informs the user that a change has occurred
+8. System terminates the session when the user exits the site.
 
 B. A user can choose to view only their own bookings when they are logged into the system.
 
@@ -55,4 +56,4 @@ B. A user can choose to view only their own bookings when they are logged into t
 3. User selects to view their own bookings.
 4. System retrieves the bookings reserved by the user, and displays the information to the user.
 5. User can alter the query data to filter the results.
-6. User exits the site when finished.
+6. System terminates the session when the user exits the site.
