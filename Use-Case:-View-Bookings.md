@@ -35,9 +35,10 @@ The user has left the view bookings section of the website after finding the sta
 3. User provides the date(s) which they are interested in viewing
 4. System retrieves the current bookings for the given room(s), and displays the information to the user.
 5. User can alter the query data to filter the results.
+6. User exits the site when finished.
 
 ## Extensions (or Alternative Flows): 
-Spontaneous live updates of booking information may be required in the event that a different user booked one or more of the rooms that are currently being viewed by a different user.
+A. Spontaneous live updates of booking information may be required in the event that a different user booked one or more of the rooms that are currently being viewed by a different user.
 
 1. User enters the view bookings section of the site
 2. User provides specific room number of query information to identify one or more rooms
@@ -46,3 +47,12 @@ Spontaneous live updates of booking information may be required in the event tha
 5. System receives update notice
 6. System updates bookings to reflect the changes
 7. System informs the user that a change has occurred
+
+B. A user can choose to view only their own bookings when they are logged into the system.
+
+1. User enters the view bookings section of the site
+2. User logs into their account. 
+3. User selects to view their own bookings.
+4. System retrieves the bookings reserved by the user, and displays the information to the user.
+5. User can alter the query data to filter the results.
+6. User exits the site when finished.
