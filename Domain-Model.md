@@ -8,4 +8,4 @@ Group Members - Guy Coccimiglio Justin Rhude Michael Thomas
 
 ## The Model
 
-![Domain Model](https://github.com/JRud52/Software_Engineering_Project/blob/master/Documents/imgs/Domain-Model.png)
+![Domain Model](https://github.com/JRud52/Software_Engineering_Project/blob/master/Documents/imgs/Domain_Model.png)
