@@ -1,3 +1,5 @@
+# Use Case: View Bookings
+
 Group Members - Guy Coccimiglio Justin Rhude Michael Thomas
 
 ## Revision History
