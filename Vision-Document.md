@@ -1,3 +1,5 @@
+#Vision Document
+
 Group Members Guy Coccimiglio Justin Rhude Michael Thomas
 
 ## Revision History
