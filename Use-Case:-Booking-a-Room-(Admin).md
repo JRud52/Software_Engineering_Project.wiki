@@ -6,7 +6,7 @@ Group Members - Guy Coccimiglio Justin Rhude Michael Thomas
 
 |     Version     |    Date      | Description  |            Author             |
 | --------------- | ------------ | ------------ | ----------------------------- |
-| Inception draft | Feb 10, 2017 | First draft. | Justin Rhude                  |
+| Inception draft | Mar 17, 2017 | First draft. | Justin Rhude                  |
 
 ### Scope: 
 Room Booking application
