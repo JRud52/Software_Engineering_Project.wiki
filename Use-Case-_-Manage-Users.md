@@ -35,6 +35,6 @@ The user has left the manage user section of the website after making the necess
 2. The admin accesses the manage user portion of the system.
 3. The admin selects either new user, edit user, or remove user.
 4. If they selected new user or edit user, they input the necessary information.
-5. The Admin can then manage other users during the session.
+5. The admin can then manage other users during the session.
 6. The admin exits the manage user section.
 7. The admin logs out.
