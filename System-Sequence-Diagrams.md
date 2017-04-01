@@ -4,16 +4,28 @@ Group Members - Guy Coccimiglio Justin Rhude Michael Thomas
 
 ## Revision History
 
-|     Version     |    Date      | Description  |            Author             |
-| --------------- | ------------ | ------------ | ----------------------------- |
-| Inception draft | Feb 17, 2017 | First draft. | Guy Coccimiglio               |
-
+|     Version     |    Date      | Description      |            Author             |
+| --------------- | ------------ | ---------------- | ----------------------------- |
+| Inception draft | Feb 17, 2017 | First draft.     | Guy Coccimiglio               |
+| Second Revision | Mar 15, 2017 | Final Version.   | Justin Rhude                  |
 
 ## Booking Room - System Sequence Diagram
-![room booking ssd](https://github.com/JRud52/Software_Engineering_Project/blob/master/Documents/imgs/BookRoomSSD.png)
+[[img/BookRoomSSD.png]]
 
 ## Releasing Room - System Sequence Diagram
-![room release ssd](https://github.com/JRud52/Software_Engineering_Project/blob/master/Documents/imgs/ReleaseRoomSSD.png)
+[[img/ReleaseRoomSSD.png]]
 
 ## View Room Booking - System Sequence Diagram
-![view room booking ssd](https://github.com/JRud52/Software_Engineering_Project/blob/master/Documents/imgs/ViewBookingSSD.png)
+[[img/ViewBookingSSD.png]]
+
+## Add User - System Sequence Diagram
+[[img/AddUserSSD.png]]
+
+## Remove User - System Sequence Diagram
+[[img/RemoveUserSSD.png]]
+
+## Add Room - System Sequence Diagram
+[[img/AddRoomSSD.png]]
+
+## Remove Room - System Sequence Diagram
+[[img/RemoveRoomSSD.png]]
