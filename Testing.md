@@ -37,4 +37,4 @@ RB4 is booking a room with an end time that takes place during a current booking
 |   Test Case   |        Expected Output        |        Actual Output        |
 | ------------- | ----------------------------- | --------------------------- |
 | RB1           | Successful Booking            | Successful booking          |
-| ------------- | ----------------------------- | --------------------------- |
+| RB2           | Conflict / Unsuccessful       | Conflict / Unsuccessful     |
