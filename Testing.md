@@ -38,3 +38,5 @@ RB4 is booking a room with an end time that takes place during a current booking
 | ------------- | ----------------------------- | --------------------------- |
 | RB1           | Successful Booking            | Successful booking          |
 | RB2           | Conflict / Unsuccessful       | Conflict / Unsuccessful     |
+| RB3           | Conflict / Unsuccessful       | Conflict / Unsuccessful     |
+| RB4           | Conflict / Unsuccessful       | Conflict / Unsuccessful     |
