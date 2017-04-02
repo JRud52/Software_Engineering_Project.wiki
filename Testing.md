@@ -32,7 +32,9 @@ RB3 is booking a room with a start time that takes place during a current bookin
 
 RB4 is booking a room with an end time that takes place during a current booking. This is tested to prevent double bookings of the rooms. The expected output would be a conflict and an unsuccessful room booking.
 
+## Testing Results
 
-|        Test Case        |        Expected Output        |        Actual Output        |
-| ----------------------- | ----------------------------- | --------------------------- |
-| RB1                     | Successful Booking            | Successful booking          |
+|   Test Case   |        Expected Output        |        Actual Output        |
+| ------------- | ----------------------------- | --------------------------- |
+| RB1           | Successful Booking            | Successful booking          |
+| ------------- | ----------------------------- | --------------------------- |
