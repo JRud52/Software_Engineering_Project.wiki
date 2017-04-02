@@ -18,10 +18,21 @@ The test cases were chosen to cover the possible inputs that the user could choo
 
 ### Test Case 1 (RB1)
 
-RB1 is booking a room with a start date that does not take place during a current booking, and an end date that takes place after the start date and doesn't take place during a current booking. The expected output would be no 
+RB1 is booking a room with a start time that does not take place during a current booking, and an end time that takes place after the start time and doesn't take place during a current booking. The expected output would be no conflicts and a successful room booked.
 
 ### Test Case 2 (RB2)
+
+RB2 is booking a room with an end time that takes place before the start time. This is tested because, logically, a user should not be able to have an end time that takes place before a start time. The expected output would be a conflict and a unsuccessful room booking.
+
+### Test Case 3 (RB3)
+
+RB3 is booking a room with a start time that takes place during a current booking. This is tested to prevent double bookings of the rooms. The expected output would be a conflict and an unsuccessful room booking.
+
+### Test Case 4 (RB4)
+
+RB4 is booking a room with an end time that takes place during a current booking. This is tested to prevent double bookings of the rooms. The expected output would be a conflict and an unsuccessful room booking.
 
 
 |        Test Case        |        Expected Output        |        Actual Output        |
 | ----------------------- | ----------------------------- | --------------------------- |
+| RB1                     | Successful Booking            | Successful booking          |
