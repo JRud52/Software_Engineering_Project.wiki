@@ -9,3 +9,4 @@ Group Members - Guy Coccimiglio Justin Rhude Michael Thomas
 | Inception draft | Feb 12, 2017 | First draft. | Michael Thomas                |
 
 
+|        Test Case        |        Expected Output        |        Actual Output        |
