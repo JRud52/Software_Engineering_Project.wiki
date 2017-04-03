@@ -32,7 +32,7 @@ A valid email and password is required for logging in. Here we will test the fun
 ##Test Case 2 (LG2)
 Here we will test the functionality of an invalid password with a valid email. 
 | Email:	| Password |
-| jon@test.com  | garbagePassword
+| jon@test.com  | garbagePassword |
 
 ##Test Case 3 (LG3)
 The third login test combines both a valid email and valid login to ensure they work properly together
