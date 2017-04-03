@@ -1,4 +1,4 @@
-# Dynamic Interaction Diagrams
+# Sequence Diagrams
 
 Group Members - Guy Coccimiglio Justin Rhude Michael Thomas
 
