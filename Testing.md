@@ -68,7 +68,7 @@ Now we will test with a inputs that should return a room.
 
 After this step all input options are locked to valid options. It is impossible to perform any actions that are invalid from this point until the room is booked.
 
-Partitioning Testing Results
+##Partitioning Testing Results
 Test Case	Expected Output	Actual Output
 LG1	Login Error	Login Error
 LG2	Login Error	Login Error
@@ -78,22 +78,21 @@ RS2	Successful search	Successful search
 RS3	Unsuccessful search	Unsuccessful search
 RS4	Successful search	Successful search
  
-Boundary Value Testing
+##Boundary Value Testing
 There are not many places where we allow inputs that can reach edge cases. However, we did come across some areas where testing near the boundaries of valid input was necessary. These include the following:
 
-Test Case 1 (CC)
+##Test Case 1 (CC)
 The calendar can cycle through months and years. The functionality used to implement this reaches a boundary on the first and last month of the year. So we tested changing between years on the calendar (Note this does not require any data input only interaction with UI elements by the user). For example going from December 2017 to January 2018.
 
 Extending rooms was the other area where boundary testing was necessary. There are 2 scenarios where boundaries are reached. When the user tries to extend past 10pm – which we do not allow or when the user tries to extend a booking that has no available space after that booking.
-Test Case 2 (ER1)
+
+##Test Case 2 (ER1)
 Here we attempt to extend the booking past 10pm.
 
-Test Case 3 (ER2)
+##Test Case 3 (ER2)
 Here we attempt to extend into a space that is already taken.
-
-
  
-Boundary Testing Results
+##Boundary Testing Results
 Test Case	Expected Output	Actual Output
 CC	Calendar month Jan 2018	Calendar month Jan 2018
 ER1	Invalid booking time	Invalid booking time
