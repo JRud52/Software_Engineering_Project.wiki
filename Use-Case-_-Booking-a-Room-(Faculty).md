@@ -35,21 +35,19 @@ Faculty logs out after completing the booking, conflicts are resolved successful
 
 1. Faculty starts new room booking session.
 2. Faculty selects the room and the date they wish to reserve it.
-3. Faculty locks the time slot in order to prevent conflicts.
-4. Faculty retrieves the current bookings for the given room and date, and displays the information to the student.
-5. Faculty selects an open slot to reserve and the amount of time they need it for.
-6. System confirms that there are no conflicts and books the room for the given times.
-7. System displays a confirmation of the room being successfully booked.
-8. Faculty can choose to book other rooms or times using this session.
-9. Faculty logs out.
+3. System retrieves the current bookings for the given room and date, and displays the information to the user.
+4. Faculty selects an open slot to reserve and the amount of time they need it for.
+5. System confirms that there are no conflicts and books the room for the given times.
+6. System displays a confirmation of the room being successfully booked.
+7. Faculty can choose to book other rooms or times using this session.
+8. Faculty logs out.
 
 ## Main Failure Scenario:
-1. Faculty starts new room booking session.
-2. Faculty selects the room and the date they wish to reserve it.
-3. Faculty locks the time slot in order to prevent conflicts.
-4. Faculty retrieves the current bookings for the given room and date, and displays the information to the student.
-5. Faculty selects an open slot to reserve and the amount of time they need it for.
-6. System confirms that there are no conflicts and books the room for the given times.
-7. System displays a confirmation of the room being successfully booked.
-8. Faculty can choose to book other rooms or times using this session.
-9. Faculty logs out.
+1. User starts new room booking session.
+2. User selects the room and the date they wish to reserve it.
+3. System retrieves the current bookings for the given room and date, and displays the information to the user.
+5. User selects an open slot to reserve and the amount of time they need it for.
+6. System confirms finds a conflict with the booking.
+7. System prompts user to try to book again.
+8. System returns to previous booking options.
+9. User retries or logs out.
