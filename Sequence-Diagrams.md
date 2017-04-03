@@ -9,22 +9,22 @@ Group Members - Guy Coccimiglio Justin Rhude Michael Thomas
 | First Revision  | Mar 15, 2017 | Final Version.   | Guy Coccimiglio               |
 
 ## Add User - Sequence Diagram
-[[img/AddUserSD.png]]
+![](https://github.com/JRud52/Software_Engineering_Project/wiki/img/AddUserSD.png)
 
 ## Booking Room - Sequence Diagram
-[[img/BookRoomSD.png]]
+![](https://github.com/JRud52/Software_Engineering_Project/wiki/img/BookRoomSD.png)
 
 ## Edit User - Sequence Diagram
-[[img/EditUserSD.png]]
+![](https://github.com/JRud52/Software_Engineering_Project/wiki/img/EditUserSD.png)
 
 ## Extend Booking - Sequence Diagram
-[[img/ExtendBookingSD.png]]
+![](https://github.com/JRud52/Software_Engineering_Project/wiki/img/ExtendBookingSD.png)
 
 ## Login - Sequence Diagram
-[[img/LoginSD.png]]
+![](https://github.com/JRud52/Software_Engineering_Project/wiki/img/LoginSD.png)
 
 ## Releasing Room - Sequence Diagram
-[[img/ReleaseRoomSD.png]]
+![](https://github.com/JRud52/Software_Engineering_Project/wiki/img/ReleaseRoomSD.png)
 
 ## View Booking - Sequence Diagram
-[[img/ViewBookingSD.png]]
+![](https://github.com/JRud52/Software_Engineering_Project/wiki/img/ViewBookingSD.png)
