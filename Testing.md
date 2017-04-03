@@ -16,14 +16,6 @@ We chose to restrict the majority of user input throughout our application. The 
 The first step to booking a room is logging in. Our first test case analyzing the login process
 
 
-## Test Case 1 (RB1)
-
-RB1 is booking a room with a start time that does not take place during a current booking, and an end time that takes place after the start time and doesn't take place during a current booking. The expected output would be no conflicts and a successful room booked.
-
-For the sake of the testing we used April 7th, start time 10:00 AM and end time 3:00 PM.
-
-## Test Case 2 (RB2)
-
 ## Test Case 1 (LG1)
 A valid email and password is required for logging in. Here we will test the functionality of an invalid email. The email used is invalid but the password is valid for jon@test.com.  
 
