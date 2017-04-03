@@ -1,24 +1,19 @@
-# Testing
-
-Group Members - Guy Coccimiglio Justin Rhude Michael Thomas
+## Testing Document
 
 ## Revision History
 
 |     Version     |    Date      | Description  |            Author             |
 | --------------- | ------------ | ------------ | ----------------------------- |
-| Inception draft | Feb 12, 2017 | First draft. | Michael Thomas                |
+| Testing Phase | Feb 12, 2017 | First draft. | Michael Thomas                |
 
 ## Functionality Tested
 
-The functionality we chose to test was booking rooms. We decided that it would be the best thing to test since it is the most important part of the application. The software is meant to allow users to book rooms as its primary function, so it would be the essential function to test and get running perfectly. 
+The functionality we chose to test was booking rooms. We decided that it would be the best thing to test since it is the most important part of the application. The software is meant to allow users to book rooms as its primary function, so it would be the essential function to test and get running perfectly.
 
-## The Test Cases
+## Partitioning Testing
 
-The test cases were chosen to cover the possible inputs that the user could choose. 
-
-Boundary Value testing was not helpful, since the user never actually enters any values. They select from the times displayed to them, so they are never able to go beyond the upper or lower boundaries of the system. We did, however, test the min and max times just to be sure.
-
-Partitioning was incredibly helpful in testing the software. One equivalence class are the dates. Since every date has the same range of times, there were no reason to test more than one day. Each day would have the same exact functionality when it came to booking rooms. There would be no difference in outcomes. 
+We chose to restrict the majority of user input throughout our application. The nature of web based programming furthers the need to us to be very cautious with what inputs we allow to be entered into the site. With that said we will provide the following equivalence classes for our partitioning testing. These equivalence classes represent valid and invalid inputs to the variable fields that we provide for the user. 
+The first step to booking a room is logging in. Our first test case analyzing the login process
 
 
 ### Test Case 1 (RB1)
@@ -29,33 +24,42 @@ For the sake of the testing we used April 7th, start time 10:00 AM and end time 
 
 ### Test Case 2 (RB2)
 
-RB2 is booking a room with an end time that takes place before the start time. This is tested because, logically, a user should not be able to have an end time that takes place before a start time. The expected output would be a conflict and a unsuccessful room booking.
+##Test Case 1 (LG1)
+A valid email and password is required for logging in. Here we will test the functionality of an invalid email. The email used is invalid but the password is valid for jon@test.com. 
+| Email:	  | Password |
+|jonny@test.com   | testHash123 |
 
-For the sake of the testing we used the same day, April 7th. We selected 5:00 PM as the start time and 4:00 PM as the end time.
+##Test Case 2 (LG2)
+Here we will test the functionality of an invalid password with a valid email. 
+| Email:	| Password |
+| jon@test.com  | garbagePassword
 
-### Test Case 3 (RB3)
+##Test Case 3 (LG3)
+The third login test combines both a valid email and valid login to ensure they work properly together
+| Email:	| Password |
+| jon@test.com | testHash123 |
 
-RB3 is booking a room with a start time that takes place during a current booking. This is tested to prevent double bookings of the rooms. The expected output would be a conflict and an unsuccessful room booking.
+The following test cases occur after a successful login. The next step is searching for a room. This can be done by searching based on parameters or by room id.
 
-For the sake of the testing we used the same day, April 7th. We selected a start time of 2:00 PM and an end time of 5:00 PM. There was already a room booked from 10:00 AM till 3:00 PM.
+##Test Case 4 (RS1)
+Here we test searching for a room via room id. This test case uses an invalid room id.
+| Room ID |
+| 10000 |
 
-### Test Case 4 (RB4)
+ 
+##Test Case 5 (RS2)
+Again, we test searching for a room via room id. This test case uses an valid room id.
+| Room ID |
+| 201 |
 
-RB4 is booking a room with an end time that takes place during a current booking. This is tested to prevent double bookings of the rooms. The expected output would be a conflict and an unsuccessful room booking.
+##Test Case 6 (RS3)
+Here we test searching for a room via min capacity and room type. It is impossible to choose an invalid room type because we use a dropdown menu with set options all of which are acceptable, likewise you cannot enter an invalid capacity because we have a fixed ranged of inputs set. We will therefore only a search that should and shouldn’t result in rooms. Here we test with inputs that should not return a room.
+| Capacity | Room Type |
+| 10	| Bio Lab (we have no rooms of this type yet) |
 
-For the sake of the testing we used the same day, April 7th. We selected a start time of 9:00 AM and an end time of 1:00 PM. There was already a room booked from 10:00 AM till 3:00 PM.
+##Test Case 7 (RS4)
+Now we will test with a inputs that should return a room.
+| Capacity | Room Type |
+| 10 | Computer Lab |
 
-### Test Case 5 (RB5)
-
-RB5 is booking a room using the minimum value for the start time (8:30 AM) as well as the maximum value for end time (10:30 PM). This allows us to test the minimum and maximum boundaries of the system, as well as the longest period of time the room can be booked for. The expected output would be a successful booking.
-
-## Testing Results
-
-|   Test Case   |        Expected Output        |        Actual Output        |
-| ------------- | ----------------------------- | --------------------------- |
-| RB1           | Successful Booking            | Successful booking          |
-| RB2           | Conflict / Unsuccessful       | Conflict / Unsuccessful     |
-| RB3           | Conflict / Unsuccessful       | Conflict / Unsuccessful     |
-| RB4           | Conflict / Unsuccessful       | Conflict / Unsuccessful     |
-| RB5           | Successful Booking            | Successful Booking          |
-
+After this step all input options are locked to valid options. It is impossible to perform any actions that are invalid from this point until the room is booked.
