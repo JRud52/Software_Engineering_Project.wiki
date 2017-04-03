@@ -13,7 +13,7 @@ The functionality we chose to test was booking rooms. We decided that it would b
 ## Partitioning Testing
 
 We chose to restrict the majority of user input throughout our application. The nature of web based programming furthers the need to us to be very cautious with what inputs we allow to be entered into the site. With that said we will provide the following equivalence classes for our partitioning testing. These equivalence classes represent valid and invalid inputs to the variable fields that we provide for the user. 
-The first step to booking a room is logging in. Our first test case analyzing the login process
+The first step to booking a room is logging in. Our first test case analyzes the login process
 
 
 ## Test Case 1 (LG1)
