@@ -27,16 +27,19 @@ For the sake of the testing we used April 7th, start time 10:00 AM and end time 
 ##Test Case 1 (LG1)
 A valid email and password is required for logging in. Here we will test the functionality of an invalid email. The email used is invalid but the password is valid for jon@test.com. 
 | Email:	  | Password |
+| --------------| ------------ |
 |jonny@test.com   | testHash123 |
 
 ##Test Case 2 (LG2)
 Here we will test the functionality of an invalid password with a valid email. 
 | Email:	| Password |
+| --------------| ------------ |
 | jon@test.com  | garbagePassword |
 
 ##Test Case 3 (LG3)
 The third login test combines both a valid email and valid login to ensure they work properly together
 | Email:	| Password |
+| --------------| ------------ |
 | jon@test.com | testHash123 |
 
 The following test cases occur after a successful login. The next step is searching for a room. This can be done by searching based on parameters or by room id.
@@ -44,6 +47,7 @@ The following test cases occur after a successful login. The next step is search
 ##Test Case 4 (RS1)
 Here we test searching for a room via room id. This test case uses an invalid room id.
 | Room ID |
+| --------|
 | 10000 |
 
  
