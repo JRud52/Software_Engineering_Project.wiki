@@ -24,20 +24,23 @@ For the sake of the testing we used April 7th, start time 10:00 AM and end time 
 
 ## Test Case 2 (RB2)
 
-##Test Case 1 (LG1)
-A valid email and password is required for logging in. Here we will test the functionality of an invalid email. The email used is invalid but the password is valid for jon@test.com. 
+## Test Case 1 (LG1)
+A valid email and password is required for logging in. Here we will test the functionality of an invalid email. The email used is invalid but the password is valid for jon@test.com.  
+
 | Email:	  | Password |
-| --------------| ------------ |
-|jonny@test.com   | testHash123 |
+| ------------- | ------------ |
+| jonny@test.com   | testHash123 |
 
 ## Test Case 2 (LG2)
 Here we will test the functionality of an invalid password with a valid email. 
+
 | Email:	| Password |
 | --------------| ------------ |
 | jon@test.com  | garbagePassword |
 
 ## Test Case 3 (LG3)
 The third login test combines both a valid email and valid login to ensure they work properly together
+
 | Email:	| Password |
 | --------------| ------------ |
 | jon@test.com | testHash123 |
@@ -46,38 +49,45 @@ The following test cases occur after a successful login. The next step is search
 
 ## Test Case 4 (RS1)
 Here we test searching for a room via room id. This test case uses an invalid room id.
+
 | Room ID |
 | --------|
 | 10000 |
 
- 
 ## Test Case 5 (RS2)
 Again, we test searching for a room via room id. This test case uses an valid room id.
+
 | Room ID |
+| --- |
 | 201 |
 
 ## Test Case 6 (RS3)
 Here we test searching for a room via min capacity and room type. It is impossible to choose an invalid room type because we use a dropdown menu with set options all of which are acceptable, likewise you cannot enter an invalid capacity because we have a fixed ranged of inputs set. We will therefore only a search that should and shouldn’t result in rooms. Here we test with inputs that should not return a room.
+
 | Capacity | Room Type |
+| --- | ---|
 | 10	| Bio Lab (we have no rooms of this type yet) |
 
 ## Test Case 7 (RS4)
 Now we will test with a inputs that should return a room.
+
 | Capacity | Room Type |
+| --- | ---|
 | 10 | Computer Lab |
 
 After this step all input options are locked to valid options. It is impossible to perform any actions that are invalid from this point until the room is booked.
 
 ## Partitioning Testing Results
-Test Case	Expected Output	Actual Output
-LG1	Login Error	Login Error
-LG2	Login Error	Login Error
-LG3	Successful Login	Successful Login
-RS1	Invalid Room ID Error	Invalid Room ID Error
-RS2	Successful search	Successful search
-RS3	Unsuccessful search	Unsuccessful search
-RS4	Successful search	Successful search
- 
+Test Case | Expected Output | Actual Output
+--- | --- | ---
+LG1 |	Login Error |	Login Error
+LG2 |	Login Error |	Login Error
+LG3 |	Successful Login |	Successful Login
+RS1 |	Invalid Room ID Error |	Invalid Room ID Error
+RS2 |	Successful search |	Successful search
+RS3 |	Unsuccessful search |	Unsuccessful search
+RS4 |	Successful search |	Successful search
+
 ## Boundary Value Testing
 There are not many places where we allow inputs that can reach edge cases. However, we did come across some areas where testing near the boundaries of valid input was necessary. These include the following:
 
@@ -93,8 +103,9 @@ Here we attempt to extend the booking past 10pm.
 Here we attempt to extend into a space that is already taken.
  
 ## Boundary Testing Results
-Test Case	Expected Output	Actual Output
-CC	Calendar month Jan 2018	Calendar month Jan 2018
-ER1	Invalid booking time	Invalid booking time
-ER2	Booking conflict	Booking conflict
+Test Case |	Expected Output |	Actual Output
+ --- | --- | ---
+CC |	Calendar month Jan 2018 |	Calendar month Jan 2018
+ER1 |	Invalid booking time |	Invalid booking time
+ER2 |	Booking conflict |	Booking conflict
 
