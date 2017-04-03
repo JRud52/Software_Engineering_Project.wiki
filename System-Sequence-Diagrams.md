@@ -12,11 +12,26 @@ Group Members - Guy Coccimiglio Justin Rhude Michael Thomas
 ## Booking Room - System Sequence Diagram
 [[img/BookRoomSSD.png]]
 
+## Booking Room Failure - System Sequence Diagram
+[[img/BookRoomFailureSSD.png]]
+
+## Extend Booking Room - System Sequence Diagram
+[[img/ExtendBookingSSD.png]]
+
+## Extend Booking Room Failure - System Sequence Diagram
+[[img/ExtendBookingFailureSSD.png]]
+
 ## Releasing Room - System Sequence Diagram
 [[img/ReleaseRoomSSD.png]]
 
+## Releasing Room Failure - System Sequence Diagram
+[[img/ReleaseRoomFailureSSD.png]]
+
 ## View Room Booking - System Sequence Diagram
 [[img/ViewBookingSSD.png]]
+
+## View Room Booking Failure - System Sequence Diagram
+[[img/ViewBookingFailureSSD.png]]
 
 ## Add User - System Sequence Diagram
 [[img/AddUserSSD.png]]
