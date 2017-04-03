@@ -42,3 +42,12 @@ Student logs out after completing the booking, conflicts are resolved successful
 8. Student can choose to book other rooms or times using this session.
 9. Student logs out.
 
+## Main Failure Scenario:
+1. User starts new room booking session.
+2. User selects the room and the date they wish to reserve it.
+3. System retrieves the current bookings for the given room and date, and displays the information to the user.
+5. User selects an open slot to reserve and the amount of time they need it for.
+6. System confirms finds a conflict with the booking.
+7. System prompts user to try to book again.
+8. System returns to previous booking options.
+9. User retries or logs out.

@@ -7,6 +7,7 @@ Group Members - Guy Coccimiglio Justin Rhude Michael Thomas
 |     Version     |    Date      | Description  |            Author             |
 | --------------- | ------------ | ------------ | ----------------------------- |
 | Inception draft | Feb 11, 2017 | First draft. | Michael Thomas                |
+| Iteration 2 | March 20, 2017 | Second draft. | Guy Coccimiglio                |
 
 ### Scope: 
 Room Booking application
@@ -32,10 +33,20 @@ The user has left the view bookings section of the website after releasing the r
 
 ## Main Success Scenario (or Basic Flow):
 
-1. User logs into their session of the view bookings section of the site.
-2. Student selects the current room they have booked.
-3. System retrieves the current bookings for the given room and date, and displays the information to the student.
+1. User logs into their account.
+2. System retrieves the active bookings held by the user.
+3. Student selects the current booking from their list of active bookings.
 4. Student selects to release the room from booking.
-5. System displays a confirmation of the room being released.
-6. System broadcasts that the room is free to all other sessions.
-7. Student logs out.
+5. System removes the booking from the list of bookings
+6. System returns the user to their dashboard
+7. User logs out.
+
+# Main Failure Scenario:
+1. User logs into their account.
+2. System retrieves the active bookings held by the user.
+3. Student selects the current booking from their list of active bookings.
+4. Student selects to release the room from booking.
+5. System fails  to remove the booking from the list of bookings
+6. System ensures original bookings are not altered
+7. System returns the user to their dashboard
+8. User can try again or log out.
